@@ -456,6 +456,30 @@ Lajavaness__bilingual_embedding_small = ModelMeta(
 """,
     extra_requirements_groups=["transformers<5"],
 )
+Mihaiii__gte_micro_v2 = ModelMeta(
+    name="Mihaiii/gte-micro-v2",
+    model_type=["dense"],
+    revision="fa182885f6c1738dde53f28416685e1c8e1d4057",
+    release_date="2024-04-22",
+    languages=["eng-Latn"],
+    loader=SentenceTransformerEncoderWrapper,
+    n_parameters=17_389_824,
+    n_embedding_parameters=11_720_448,
+    memory_usage_mb=66,
+    max_tokens=512,
+    embed_dim=384,
+    license="mit",
+    open_weights=True,
+    public_training_code=None,
+    public_training_data=None,
+    framework=["PyTorch", "Sentence Transformers", "ONNX", "safetensors"],
+    reference="https://huggingface.co/Mihaiii/gte-micro-v2",
+    similarity_fn_name=ScoringFunction.COSINE,
+    use_instructions=False,
+    training_datasets=None,  # source model is GTE-tiny where training data is unknown
+    adapted_from="TaylorAI/gte-tiny",
+    superseded_by=None,
+)
 Mihaiii__Bulbasaur = ModelMeta(
     name="Mihaiii/Bulbasaur",
     model_type=["dense"],
