@@ -1984,6 +1984,32 @@ silma_ai__silma_embedding_matryoshka_v0_1 = ModelMeta(
     citation=None,
 )
 
+silma_ai__silma_embedding_sts_v0_1 = ModelMeta(
+    name="silma-ai/silma-embedding-sts-v0.1",
+    model_type=["dense"],
+    revision="8227d44fc7f6205a6ced8acfdb1107a9a22e3c14",
+    release_date="2024-10-13",
+    languages=["ara-Arab", "eng-Latn"],
+    loader=SentenceTransformerEncoderWrapper,
+    n_parameters=135193344,
+    n_embedding_parameters=49_152_000,
+    memory_usage_mb=516,
+    max_tokens=512.0,
+    embed_dim=768,
+    license="apache-2.0",
+    open_weights=True,
+    public_training_code=None,
+    public_training_data=None,
+    framework=["PyTorch", "Sentence Transformers", "safetensors"],
+    reference="https://huggingface.co/silma-ai/silma-embedding-sts-v0.1",
+    similarity_fn_name=ScoringFunction.COSINE,
+    use_instructions=None,
+    training_datasets=None,
+    adapted_from="silma-ai/silma-embeddding-matryoshka-v0.1",
+    superseded_by=None,
+    citation=None,
+)
+
 sbert_chinese_general_v1 = ModelMeta(
     name="DMetaSoul/sbert-chinese-general-v1",
     model_type=["dense"],
