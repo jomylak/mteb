@@ -456,6 +456,36 @@ Lajavaness__bilingual_embedding_small = ModelMeta(
 """,
     extra_requirements_groups=["transformers<5"],
 )
+dangvantuan__french_document_embedding = ModelMeta(
+    name="dangvantuan/french-document-embedding",
+    model_type=["dense"],
+    revision="4f99da7d847d33af7a89107de805f1af881c5018",
+    release_date="2024-08-16",
+    languages=["fra-Latn", "eng-Latn"],
+    loader=SentenceTransformerEncoderWrapper,
+    loader_kwargs=dict(
+        trust_remote_code=True,
+    ),
+    n_parameters=305368320,
+    n_embedding_parameters=192_036_864,
+    memory_usage_mb=1165,
+    max_tokens=8192.0,
+    embed_dim=768,
+    license="apache-2.0",
+    open_weights=True,
+    public_training_code=None,
+    public_training_data=None,
+    framework=["PyTorch", "Sentence Transformers", "safetensors", "Transformers"],
+    reference="https://huggingface.co/dangvantuan/french-document-embedding",
+    similarity_fn_name=ScoringFunction.COSINE,
+    use_instructions=None,
+    training_datasets=None,
+    adapted_from="Alibaba-NLP/gte-multilingual-base",
+    superseded_by=None,
+    citation=None,
+    extra_requirements_groups=["transformers<5"],
+)
+
 Mihaiii__Bulbasaur = ModelMeta(
     name="Mihaiii/Bulbasaur",
     model_type=["dense"],
