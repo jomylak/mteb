@@ -38,6 +38,41 @@ arabic_triplet_matryoshka = ModelMeta(
 }""",
 )
 
+gate_arabert_v1 = ModelMeta(
+    loader=SentenceTransformerEncoderWrapper,
+    name="Omartificial-Intelligence-Space/GATE-AraBert-v1",
+    model_type=["dense"],
+    languages=["ara-Arab"],
+    open_weights=True,
+    revision="c412cd4d9a7f8cb1c16b519a8c47ac9e89a83083",
+    release_date="2024-08-03",
+    n_parameters=135193344,
+    n_embedding_parameters=49_152_000,
+    memory_usage_mb=516,
+    embed_dim=768,
+    license="apache-2.0",
+    max_tokens=512,
+    reference="https://huggingface.co/Omartificial-Intelligence-Space/GATE-AraBert-v1",
+    similarity_fn_name=ScoringFunction.COSINE,
+    framework=["Sentence Transformers", "PyTorch", "safetensors", "Transformers"],
+    use_instructions=False,
+    public_training_code=None,
+    public_training_data=None,
+    adapted_from="Omartificial-Intelligence-Space/Arabic-Triplet-Matryoshka-V2",
+    training_datasets=None,  # Arabic AllNLI and Arabic STS-B translations, not MTEB tasks
+    citation="""
+    @inproceedings{nacar_gate_2026,
+  author = {Nacar, Omer and Koubaa, Anis and Sibaee, Serry and Alhabashi, Yasser and Ammar, Adel and Boulila, Wadii},
+  booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2026},
+  doi = {10.18653/2026.findings-emnlp.1952},
+  pages = {41623–41634},
+  publisher = {Association for Computational Linguistics},
+  title = {GATE: General Arabic Text Embedding for Enhanced Semantic Textual Similarity with Matryoshka Representation Learning and Hybrid Loss Training},
+  url = {https://doi.org/10.18653/2026.findings-emnlp.1952},
+  year = {2026},
+}""",
+)
+
 arabic_retrieval_v1 = ModelMeta(
     loader=SentenceTransformerEncoderWrapper,
     name="omarelshehy/Arabic-Retrieval-v1.0",
