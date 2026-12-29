@@ -456,6 +456,36 @@ Lajavaness__bilingual_embedding_small = ModelMeta(
 """,
     extra_requirements_groups=["transformers<5"],
 )
+Lajavaness__bilingual_document_embedding = ModelMeta(
+    name="Lajavaness/bilingual-document-embedding",
+    model_type=["dense"],
+    revision="97284a0924ea15e38cab021294e308ce6878df00",
+    release_date="2024-06-29",
+    languages=["fra-Latn", "eng-Latn"],
+    loader=SentenceTransformerEncoderWrapper,
+    loader_kwargs=dict(
+        trust_remote_code=True,
+    ),
+    n_parameters=567754752,
+    n_embedding_parameters=256_002_048,
+    memory_usage_mb=2166,
+    max_tokens=8192.0,
+    embed_dim=1024,
+    license="apache-2.0",
+    open_weights=True,
+    public_training_code=None,
+    public_training_data=None,
+    framework=["PyTorch", "Sentence Transformers", "safetensors", "Transformers"],
+    reference="https://huggingface.co/Lajavaness/bilingual-document-embedding",
+    similarity_fn_name=ScoringFunction.COSINE,
+    use_instructions=None,
+    training_datasets=bilingual_embedding_training_data,
+    adapted_from="BAAI/bge-m3",
+    superseded_by=None,
+    citation=None,
+    extra_requirements_groups=["transformers<5"],
+)
+
 Mihaiii__Bulbasaur = ModelMeta(
     name="Mihaiii/Bulbasaur",
     model_type=["dense"],
